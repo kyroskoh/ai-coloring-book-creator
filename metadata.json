@@ -1,0 +1,5 @@
+{
+  "name": "AI Coloring Book Creator",
+  "description": "An interactive children's app that generates personalized, printable coloring books based on a theme and name. It also features a friendly chatbot for answering questions, powered by the Gemini API.",
+  "requestFramePermissions": []
+}
